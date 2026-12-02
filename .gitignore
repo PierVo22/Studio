@@ -1,0 +1,54 @@
+# Dipendenze
+node_modules/
+
+# Dati dell'app: database, file caricati, temporanei
+mio-app-studio/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.pcm
+
+# File di studio finiti per errore nel progetto (lezioni, PDF, registrazioni)
+*.pdf
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.avi
+*.zip
+
+# Modelli di IA scaricati (Whisper è nella cache di node_modules, ma potrebbe essere spostato)
+.cache/
+models/
+*.onnx
+*.onnx_data
+*.bin
+*.safetensors
+
+# Programmi esterni scaricati in locale (es. ffmpeg)
+tools/
+
+# Configurazione locale e segreti
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build e cache
+dist/
+.vite/
+*.log
+
+# Sistema ed editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

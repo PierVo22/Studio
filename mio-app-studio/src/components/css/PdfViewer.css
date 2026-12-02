@@ -1,0 +1,125 @@
+.pdf-viewer-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* <-- Fondamentale per farlo espandere nello spazio rimanente */
+  height: 100%;
+  width: 100%;
+  background-color: #0f172a;
+  color: #f8fafc;
+  overflow: hidden;
+}
+
+.pdf-viewer-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: #94a3b8;
+  background-color: #0f172a;
+  font-size: 0.95rem;
+  padding: 20px;
+  text-align: center;
+}
+
+.pdf-viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: transparent;
+  min-height: 50px;
+}
+
+.pdf-title {
+  font-weight: 500;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60%;
+}
+
+.pdf-viewer-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.tab-btn {
+  background-color: #334155;
+  color: #cbd5e1;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  background-color: #475569;
+  color: #ffffff;
+}
+
+.tab-btn.active {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.pdf-viewer-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.pdf-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.notes-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+  background-color: #0f172a;
+  box-sizing: border-box;
+}
+
+
+.save-notes-btn {
+  background-color: #10b981;
+  color: #ffffff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.save-notes-btn:hover {
+  background-color: #059669;
+}
+
+.notes-textarea {
+  flex: 1;
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  resize: none;
+  outline: none;
+  line-height: 1.6;
+}
+
+.notes-textarea:focus {
+  border-color: #3b82f6;
+}

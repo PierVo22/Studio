@@ -1,0 +1,112 @@
+/* Header Superiore */
+.header {
+  height: 56px;
+  background-color: #1e293b;
+  border-bottom: 1px solid #334155;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.app-header {
+  height: auto; 
+  background-color: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+  padding-top: 5px;
+  padding-bottom: 6px;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.header-brand h1 {
+  font-size: 1.1rem;
+  margin: 0;
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+/* --- TIMERS STYLING --- */
+.timers-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pomodoro-container {
+  display: flex;
+  align-items: center;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 1.5rem;
+  padding: 4px 8px;
+  gap: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Effetto al passaggio del mouse sull'intero blocco del timer */
+.pomodoro-container:hover {
+  border-color: #475569;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.timer-time-button {
+  background-color: transparent;
+  border: none;
+  color: #f8fafc;
+  font-family: monospace;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.timer-time-button:hover {
+  background-color: #1e293b;
+  color: #38bdf8; /* Leggero tocco azzurro al passaggio */
+}
+
+.timer-reset-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 4px 6px;
+  border-radius: 6px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  opacity: 0.7;
+}
+
+.timer-reset-button:hover {
+  opacity: 1;
+  background-color: #1e293b;
+  transform: rotate(360deg); /* Piccola rotazione simpatica quando ci passi sopra col mouse */
+}
+
+.logout-button{
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ef4444;
+  background: transparent;
+  color: #ef4444;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.header-user{
+  display: flex;
+  align-items: center; 
+  gap: 0.85rem;
+  margin-left: 20px;
+}

@@ -1,0 +1,293 @@
+.sidebar {
+  width: 300px;
+  min-width: 280px;
+  max-width: 320px;
+  height: 100%;
+  background-color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 1rem;
+  overflow-y: auto;
+  box-sizing: border-box;
+
+}
+
+
+.sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent; /* Firefox: invisibile a riposo */
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.25); /* Grigio molto tenue a riposo */
+  border-radius: 9999px;
+}
+
+/* ─── Scrollbar quando la Sidebar è selezionata (:hover o :focus-within) ─── */
+.sidebar:hover,
+.sidebar:focus-within {
+  scrollbar-color: #64748b #f1f5f9; /* Firefox */
+}
+
+.sidebar:hover::-webkit-scrollbar-track,
+.sidebar:focus-within::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.sidebar:hover::-webkit-scrollbar-thumb,
+.sidebar:focus-within::-webkit-scrollbar-thumb {
+  background-color: #64748b; /* Più scura e ben visibile quando attiva */
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background-color: #2563eb; /* Blu quando trascini direttamente la barra */
+}
+
+
+.sidebar-header-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.sidebar-top-actions {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.sidebar-zip-btn {
+  flex: 1;
+  text-align: center;
+  padding: 0.5rem 0.6rem;
+  background-color: #1e293b;
+  color: #FFF;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sidebar-zip-btn:hover {
+  background-color: #FFF;
+  color:#1e293b;
+}
+
+.sidebar-add-form {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.sidebar-add-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  background: #1e293b;
+  outline: none;
+}
+
+.sidebar-add-form input:focus {
+  border-color: #3b82f6;
+}
+
+.sidebar-add-form button {
+  padding: 0.5rem 0.8rem;
+  background-color: #2563eb;
+  color: #1e293b;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sidebar-add-form button:hover {
+  background-color: #1d4ed8;
+}
+
+.sidebar-empty-box {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background: #1e293b;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.sidebar-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.sidebar-subject-card {
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 0.9rem;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sidebar-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 0.55rem;
+}
+
+.sidebar-card-top h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #FFF;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.sidebar-upload-chip {
+  padding: 0.25rem 0.55rem;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sidebar-upload-chip:hover {
+  background: #dbeafe;
+}
+
+.sidebar-delete-subject-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 0.88rem;
+  padding: 0.2rem 0.35rem;
+  border-radius: 4px;
+}
+
+.sidebar-delete-subject-btn:hover {
+  color: #ef4444;
+  background: #fef2f2;
+}
+
+.sidebar-duplicate-warning {
+  font-size: 0.78rem;
+  color: #b45309;
+  background: #fef3c7;
+  padding: 0.35rem 0.55rem;
+  border-radius: 6px;
+}
+
+.sidebar-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.sidebar-file-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.sidebar-group-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #FFF;
+}
+
+.sidebar-empty-hint {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.sidebar-pill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.sidebar-file-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+.sidebar-file-pill.pdf-pill:hover {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.sidebar-file-pill.active {
+  border-color: #3b82f6;
+  background: #dbeafe;
+  font-weight: 600;
+}
+
+.sidebar-pill-open {
+  flex: 1;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 0.35rem 0.5rem;
+  cursor: pointer;
+  color: #1e293b;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar-pill-remove {
+  background: transparent;
+  border: none;
+  padding: 0.25rem 0.45rem;
+  color: #94a3b8;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.sidebar-pill-remove:hover {
+  color: #ef4444;
+}
+

@@ -1,0 +1,30 @@
+.audio-player-container {
+  background-color: transparent;
+  padding: 10px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.audio-header-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.audio-title {
+  font-size: 0.95rem;
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+/* Stile moderno per il player nativo */
+.modern-native-audio {
+  width: 100%;
+  height: 40px;
+  border-radius: 6px;
+  outline: none;
+  color-scheme: dark; /* Forza i controlli del browser in modalità scura */
+}

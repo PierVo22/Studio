@@ -1,0 +1,3 @@
+# Fine riga corrette per ogni sistema, qualunque sia quello di chi fa il commit
+*.bat text eol=crlf
+*.sh  text eol=lf

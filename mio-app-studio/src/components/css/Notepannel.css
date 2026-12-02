@@ -1,0 +1,181 @@
+.notes-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #0f172a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.notes-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.7rem;
+}
+
+.format-btn {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.format-btn:hover {
+  background-color: #334155;
+  color: #ffffff;
+  border-color: #475569;
+}
+
+.format-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Separatore verticale nella toolbar */
+.toolbar-separator {
+  border-left: 1px solid #334155;
+  height: 20px;
+  margin: 0 4px;
+}
+
+/* Pulsante specifico per la trascrizione */
+.transcribe-btn {
+  font-weight: bold;
+  padding: 4px 12px;
+  background-color: #1e3a8a; /* Blu scuro elegante */
+  border-color: #2563eb;
+  color: #93c5fd;
+}
+
+.transcribe-btn:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border-color: #3b82f6;
+}
+
+/* Stato di caricamento (loading) */
+.transcribe-btn.loading {
+  background-color: #334155;
+  color: #94a3b8;
+  border-color: #475569;
+  cursor: wait;
+}
+
+/* Box degli errori */
+.notes-error {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-left: 3px solid #ef4444;
+  color: #fca5a5;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.notes-textarea {
+  flex: 1;
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  color: #f8fafc;
+  padding: 16px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  resize: none;
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+
+.notes-textarea:focus {
+  outline: none;
+}
+
+.transcribe-progress-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 6px;
+  padding: 4px 10px;
+  background-color: transparent;
+  border-radius: 6px;
+}
+
+.transcribe-progress-track {
+  width: 90px;
+  height: 8px;
+  background-color: #334155;
+  border-radius: 9999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.transcribe-progress-fill {
+  height: 100%;
+  background-color: #2563eb;
+  border-radius: 9999px;
+  transition: width 0.4s ease;
+}
+
+.transcribe-progress-fill.indeterminate {
+  animation: progress-slide 1.2s infinite ease-in-out;
+}
+
+@keyframes progress-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+.transcribe-progress-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #FFF;
+  white-space: nowrap;
+}
+
+.notes-rich-editor {
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  cursor: text;
+  line-height: 1.55;
+}
+
+.notes-rich-editor:empty::before {
+  content: attr(data-placeholder);
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+.notes-rich-editor h3 {
+  margin: 0.65rem 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #FFF;
+}
+
+.notes-rich-editor ul {
+  margin: 0.35rem 0;
+  padding-left: 1.35rem;
+}
+
+.notes-rich-editor strong {
+  font-weight: 700;
+}
+
+.notes-rich-editor em {
+  font-style: italic;
+}
